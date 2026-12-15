@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+.title {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform:translateX(-50%);
+}
+
+.description {
+      text-align: center;
+      line-height: 2;
+      font-size:18px;
+      position:fixed;
+      top: 200px;
+      left: 50%;
+      transform:translateX(-50%);
+}
+
+
+a {
+      text-decoration: none;
+      color:#333;
+}
+
+a:hover {
+      color: goldenrod;
+}
+
+
+nav {
+      display: flex;
+      gap: 20px;
+      position: absolute;
+      top: 100px;
+      background-color: whitesmoke;
+      border-width: 2px;
+      padding-left: 20px;
+      padding-right: 20px;
+      border-style: solid;
+      border-color: goldenrod;
+      left:50%;
+      transform:translateX(-50%);
+      font-family: sans-serif;
+      font-size: 20px;
+      line-height: 3;
+      
+}
+
+* {     
+      margin: 0;
+      padding: 0;
+      box-sizing: content-box;
+}
+
+html {
+      background-color: #f6f1ea
+}
+body {
+      display:flex;
+      align-items:center;
+      justify-content:flex-start;
+      min-height: 100vh;
+}
+
+#piano_image {
+      position: absolute;
+      left: 50%;
+      transform:translateX(-50%);
+      height: 300px;
+
+}
+
+body {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.piano-box {
+      position: fixed;
+      top: 400px;
+      left: 50%;
+      transform:translateX(-50%);
+      width:500px;
+      border-radius:20px;
+      padding: 30px 35px;
+      background:rgba(0, 0, 0, 0.925);
+}
+
+.piano-box header {
+      color:grey;
+      display: flex;
+      align-items:center;
+      justify-content: space-between;
+}
+header h2 {
+      font-size: 23px;
+}
+
+
+.keys-checker input {
+      width:30px;
+      height:30px;
+      accent-color: #f6f1ea;
+}
+.piano-keys {
+      cursor: pointer;
+      user-select:none;
+      list-style:none;
+      color:#b9a179;
+      display: flex;
+      position: relative;
+      margin-top: 40px;
+}
+
+.piano-keys .key-white {
+      width: 70px;
+      height:230px;
+      border-radius: 5px;
+      border: 1px solid #000;
+      background: linear-gradient(#fff 96%, #eee 4%);
+}
+
+.piano-keys .key-white:active {
+      background: gainsboro;
+}
+
+.piano-keys .key-black {
+      width:44px;
+      height: 140px;
+      margin-top: 0;
+      margin-right: -22px;
+      margin-bottom: 0;
+      margin-left: -22px;
+      z-index: 2;
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 5px;
+      border-bottom-left-radius: 5px;
+      background: linear-gradient(#333, #000);
+      position: relative;
+}
+
+.piano-keys .key-black:active {
+      background: darkgray;
+}
+.piano-keys key {
+      position: absolute;
+      bottom: 20px;
+      width: 14%;
+      font-size: 19px;
+      text-align: center;
+}
+/* black key letter positioning */
+.key-black key {
+      width:100%;
+}
